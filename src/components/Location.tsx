@@ -8,15 +8,15 @@ import OrderDialog from "@/components/ui/order-dialog";
 
 const Card = ({ icon, title, children, accentColor = "#FF6FA7" }) => {
   return (
-    <div className="bg-white rounded-2xl shadow-md p-5 flex gap-3 items-start hover:shadow-lg transition-all duration-300 group border border-white/50">
+    <div className="bg-white rounded-2xl shadow-md p-6 flex gap-4 items-start hover:shadow-lg transition-all duration-300 group border border-white/50">
       <div 
-        className="w-8 h-8 md:w-10 md:h-10 rounded-full flex items-center justify-center flex-shrink-0 group-hover:transform group-hover:-translate-y-1 transition-transform duration-300"
+        className="w-10 h-10 md:w-12 md:h-12 rounded-full flex items-center justify-center flex-shrink-0 group-hover:transform group-hover:-translate-y-1 transition-transform duration-300"
         style={{ color: accentColor }}
       >
         {icon}
       </div>
       <div className="flex-1">
-        <h3 className="font-quicksand font-semibold text-base md:text-lg text-[#3A2B2A] mb-1">
+        <h3 className="font-quicksand font-semibold text-lg md:text-xl text-[#3A2B2A] mb-2">
           {title}
         </h3>
         {children}
@@ -40,7 +40,7 @@ const Location = () => {
   };
 
   return (
-    <section id="contacto" className="py-16 md:py-24 relative bg-[#F15A8C]">
+    <section id="contacto" className="py-24 relative bg-[#F15A8C]">
       {/* Background Pattern */}
       <div className="absolute inset-0 -z-10">
         <img 
@@ -52,8 +52,8 @@ const Location = () => {
       </div>
       <div className="container mx-auto px-6 lg:px-12">
         <FadeIn direction="up">
-          <div className="text-center mb-10 md:mb-16">
-            <h2 className="font-quicksand font-bold text-3xl md:text-4xl lg:text-5xl text-white mb-4 md:mb-6">
+          <div className="text-center mb-16">
+            <h2 className="font-quicksand font-bold text-4xl lg:text-5xl text-white mb-6">
               Onde estamos
             </h2>
             <p className="font-quicksand text-lg text-white/90 max-w-2xl mx-auto">
@@ -62,9 +62,9 @@ const Location = () => {
           </div>
         </FadeIn>
 
-        <div className="flex flex-col gap-8">
+        <div className="grid lg:grid-cols-12 gap-12">
           {/* Map - Full Width with 16:9 ratio */}
-          <FadeIn direction="up" className="w-full">
+          <FadeIn direction="up" className="lg:col-span-6 col-span-12">
             <div className="relative w-full rounded-3xl overflow-hidden shadow-xl border border-white/30" style={{ paddingBottom: "56.25%" }}>
               <iframe
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.7167!2d-9.1505!3d38.7167!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd19338051787e5f%3A0x1bf95086a2b7d112!2sR.%20Alexandre%20Herculano%207B%2C%201150-005%20Lisboa!5e0!3m2!1spt-PT!2spt!4v1693518789012!5m2!1spt-PT!2spt"
@@ -78,12 +78,12 @@ const Location = () => {
             </div>
             
             {/* Map CTAs */}
-            <div className="flex flex-col gap-3 mt-4">
+            <div className="flex flex-col sm:flex-row gap-4 mt-4 justify-center">
               <a 
                 href={googleMapsDirectionsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="comic-button flex items-center justify-center gap-2 w-full"
+                className="comic-button flex items-center justify-center gap-2"
               >
                 <Navigation size={18} /> Traçar rota
               </a>
@@ -91,16 +91,16 @@ const Location = () => {
                 href={googleMapsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="comic-button flex items-center justify-center gap-2 w-full"
+                className="comic-button flex items-center justify-center gap-2"
               >
                 <ExternalLink size={18} /> Abrir no Google Maps
               </a>
             </div>
           </FadeIn>
 
-          {/* Contact Info Cards - 1 column on mobile, 2 on larger screens */}
-          <div className="w-full">
-            <div className="grid grid-cols-1 gap-6">
+          {/* Contact Info Cards - 2 columns grid */}
+          <div className="lg:col-span-6 col-span-12">
+            <div className="grid md:grid-cols-2 gap-6">
               {/* Address Card */}
               <FadeIn direction="right" delay={100}>
                 <Card 
