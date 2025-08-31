@@ -1,0 +1,28 @@
+.comic-button {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  color: #fff;
+  background-color: #F15A8C;
+  border: 2px solid #000;
+  border-radius: 30px;
+  box-shadow: 5px 5px 0px #000;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.comic-button:hover {
+  background-color: #fff;
+  color: #F15A8C;
+  border: 2px solid #F15A8C;
+  box-shadow: 5px 5px 0px #F15A8C;
+}
+
+.comic-button:active {
+  background-color: #fcf414;
+  box-shadow: none;
+  transform: translateY(4px);
+}

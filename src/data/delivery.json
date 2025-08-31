@@ -1,0 +1,18 @@
+{
+  "uberEats": {
+    "url": "https://www.ubereats.com/pt-pt/store/royal-dough-lisboa",
+    "label": "Peça no Uber Eats",
+    "icon": "🚚"
+  },
+  "glovo": {
+    "url": "https://glovoapp.com/pt/pt/lisboa/royal-dough-lis",
+    "label": "Peça no Glovo",
+    "icon": "📱"
+  },
+  "whatsapp": {
+    "number": "+351912345678",
+    "message": "Olá! Gostaria de fazer um pedido de donuts",
+    "label": "Peça por WhatsApp",
+    "icon": "💬"
+  }
+}

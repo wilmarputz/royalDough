@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta http-equiv="content-language" content="pt-PT" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#FFF7F0" />
+    
+    <title>Royal Dough</title>
+    <meta name="description" content="Royal Dough - Doughnuts artesanais em Lisboa" />
+    <meta name="keywords" content="doughnuts lisboa, royal dough, doughnuts artesanais, delivery lisboa" />
+    <meta name="author" content="Royal Dough" />
+    <meta name="robots" content="index, follow" />
+    
+    <link rel="canonical" href="https://royaldough.pt/" />
+    <link rel="alternate" hreflang="pt-PT" href="https://royaldough.pt/" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:site_name" content="Royal Dough" />
+    <meta property="og:title" content="Doughnuts artesanais em Lisboa | Royal Dough" />
+    <meta property="og:description" content="Doughnuts artesanais frescos e criativos com mais de 150 sabores únicos. Entrega rápida em Lisboa através do Uber Eats e Glovo." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://royaldough.pt/" />
+    <meta property="og:image" content="https://royaldough.pt/images/og/box.jpg" />
+    <meta property="og:locale" content="pt_PT" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@royaldough_pt" />
+    <meta name="twitter:title" content="Royal Dough - Doughnuts artesanais em Lisboa" />
+    <meta name="twitter:description" content="Doughnuts artesanais com +150 sabores. Peça pelo Uber Eats ou Glovo!" />
+    <meta name="twitter:image" content="https://royaldough.pt/images/og/box.jpg" />
+    
+    <!-- Favicon & PWA -->
+    <link rel="icon" href="/favicon.ico" sizes="16x16" />
+    <link rel="icon" href="/public/favicon.ico" type="image/x-icon" sizes="16x16 32x32" />
+    <link rel="shortcut icon" href="/public/favicon.ico" type="image/x-icon" sizes="16x16" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    
+    <!-- Preloading -->
+    <link rel="preload" href="/src/assets/hero-image.jpg" as="image" />
+    
+    <!-- Google Fonts - Quicksand -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript>
+      <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    </noscript>
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Royal Dough",
+        "image": "https://royaldough.pt/images/logo-text.png",
+        "description": "Doughnuts artesanais com mais de 150 sabores em Lisboa",
+        "servesCuisine": "Doughnuts",
+        "areaServed": "Lisboa",
+        "acceptsReservations": false,
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua das Flores, 123",
+          "addressLocality": "Lisboa",
+          "postalCode": "1200-195",
+          "addressCountry": "PT"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 38.7167,
+          "longitude": -9.1505
+        },
+        "url": "https://royaldough.pt/",
+        "telephone": "+351912345678",
+        "priceRange": "€€",
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "22:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "09:00",
+            "closes": "23:00"
+          }
+        ],
+        "makesOffer": {
+          "@type": "ItemList",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "MenuItem",
+                "name": "Doughnuts Artesanais"
+              },
+              "deliveryMethod": "Delivery",
+              "availability": "InStock",
+              "url": "https://www.ubereats.com/pt-en/store/royal-dough"
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "MenuItem",
+                "name": "Caixas de Doughnuts"
+              },
+              "deliveryMethod": "Delivery",
+              "availability": "InStock",
+              "url": "https://glovoapp.com/pt/en/lisbon/royal-dough/"
+            }
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "url": "https://royaldough.pt/",
+        "name": "Royal Dough - Doughnuts Artesanais",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://royaldough.pt/search?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    ]
+    </script>
+  </head>
+
+  <body>
+    <main id="root"></main>
+    <script type="module" src="/src/main.tsx" defer></script>
+  </body>
+</html>
